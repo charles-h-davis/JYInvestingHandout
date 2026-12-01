@@ -1,0 +1,11 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# generated scene graph (rebuild with `python tools/extract.py`)
+assets/data/
+
+# verification artefacts (rebuild with tools/verify.py / tools/shots.py)
+tools/reference/
+tools/screenshots/
+tools/art-only.html
